@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T19:12:43Z",
+  "generatedAt": "2026-12-30T19:20:12Z",
   "source": "github",
   "global": {
     "maintenance": {
@@ -30,8 +30,8 @@
     "latestVersionCode": 6,
     "latestVersionName": "1.0.0",
     "minSupportedVersionCode": 0,
-    "updateUrl": "https://github.com/primemonir/Prime-Data-Tracker/releases/download/v1.0.0/Prime-Data-Tracker-v1.0.0.apk",
-    "fallbackUrl": "https://raw.githubusercontent.com/primemonir/prime-downloads/main/PrimeDataTracker-1.apk",
+    "updateUrl": "https://raw.githubusercontent.com/primemonir/prime-downloads/main/PrimeDataTracker-1.apk",
+    "fallbackUrl": "https://github.com/primemonir/Prime-Data-Tracker/releases/download/v1.0.0/Prime-Data-Tracker-v1.0.0.apk",
     "sha256": "6c7de409ee89a991aba4618fc01c66f977f9ca6ebbedb6c8a6168543a778d123",
     "sizeBytes": 2636891,
     "signerSha256": "706cfbd653324b7795980b1c387627d5b14c467e20f68b8270292806c4a4046b",
@@ -59,6 +59,6 @@
       "level": "info",
       "expiresAt": ""
     },
-    "updatedAt": "2026-12-30T19:12:43Z"
+    "updatedAt": "2026-12-30T19:20:12Z"
   }
 }
