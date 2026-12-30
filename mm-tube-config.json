@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "latestVersionCode": 111,
+  "latestVersionName": "1.0.1",
+  "forceUpdate": false,
+  "updateTitle": "MM Tube update available",
+  "updateMessage": "MM Tube-এর নতুন version তৈরি। Update করলেই সব নতুন সুবিধা পাবেন, history ও favorites থাকবে।",
+  "updateUrl": "https://raw.githubusercontent.com/primemonir/prime-downloads/main/MMTube-3.apk",
+  "updateSizeBytes": 2456941,
+  "sha256": "71d5565496abbf61c654ce8d49f52b170ef736948bb4f20c118ce09415d64a93",
+  "changelog": [
+    "Fixed: update check আরও শক্ত — Prime Web down হলেও GitHub fallback থেকে update আসবে",
+    "Fixed: update check retry ও আসল কারণ দেখানো"
+  ],
+  "announcement": {
+    "id": "v111-2026-12-30",
+    "title": "MM Tube 1.0.1",
+    "message": "MM Tube update system এখন আরও শক্ত — দুই জায়গা থেকে update check হয়।",
+    "buttonText": "OK",
+    "url": ""
+  }
+}
