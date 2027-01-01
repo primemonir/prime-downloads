@@ -1,25 +1,21 @@
 {
   "announcement": {
     "buttonText": "OK",
-    "id": "v126-2027-01-01",
-    "message": "MM Tube এখন Prime Tube-এর মতো design — Shorts, Music, সব নতুন।",
+    "id": "v127-2027-01-01",
+    "message": "Update loop fix — এখন update একবারই আসবে।",
     "title": "MM Tube update",
     "url": ""
   },
   "changelog": [
-    "New: Prime Tube-এর মতো design, icon ও loading — phone + TV",
-    "New: Shorts full-screen vertical player, আসল Shorts video",
-    "New: Music — Charts, Top artists, playlist ও Now Playing",
-    "Fixed: video click-এ crash, Profile crash",
-    "New: quality Auto 1080p/1.5K, স্পষ্ট thumbnail, RAM অনুযায়ী optimize"
+    "Fixed: update বারবার আসার loop fix"
   ],
   "forceUpdate": false,
-  "latestVersionCode": 126,
+  "latestVersionCode": 127,
   "latestVersionName": "1.0.1",
   "schema": 1,
-  "sha256": "3792130cafd524188899928774e1781dead083f6925a2c82fa2d3f70daecacf9",
-  "updateMessage": "MM Tube-এর বড় update তৈরি — Prime Tube-এর মতো design, Shorts ও Music। Update করলেই সব নতুন সুবিধা পাবেন, history ও favorites থাকবে।",
+  "sha256": "ae27c270124bf70ee3761bfb2004ca52d6da193c8e7922c1c6c9d083d78e310c",
+  "updateMessage": "MM Tube update loop fix। Update করলেই আর বারবার popup আসবে না।",
   "updateSizeBytes": 4460418,
   "updateTitle": "MM Tube update available",
-  "updateUrl": "https://raw.githubusercontent.com/primemonir/prime-downloads/main/MMTube-18.apk"
+  "updateUrl": "https://raw.githubusercontent.com/primemonir/prime-downloads/main/MMTube-19.apk"
 }
