@@ -1,21 +1,25 @@
 {
   "announcement": {
     "buttonText": "OK",
-    "id": "v127-2027-01-01",
-    "message": "Update loop fix — এখন update একবারই আসবে।",
+    "id": "v128-2027-01-01",
+    "message": "MM Tube TV mode ঠিক হয়েছে — বাম rail, focus, related video।",
     "title": "MM Tube update",
     "url": ""
   },
   "changelog": [
-    "Fixed: update বারবার আসার loop fix"
+    "Fixed: TV-তে বাম পাশে three-line menu rail, mobile navigation নয়",
+    "Fixed: focus কালো হয়ে যাওয়া — এখন সবুজ highlight, icon দেখা যায়",
+    "Fixed: ডান/নিচে D-pad-এ পরের video ও পরের row",
+    "New: player-এ নিচে related video serial, option দুই সারিতে সাজানো",
+    "Fixed: loading pause button-এর জায়গায়, একই size"
   ],
   "forceUpdate": false,
-  "latestVersionCode": 127,
+  "latestVersionCode": 128,
   "latestVersionName": "1.0.1",
   "schema": 1,
-  "sha256": "ae27c270124bf70ee3761bfb2004ca52d6da193c8e7922c1c6c9d083d78e310c",
-  "updateMessage": "MM Tube update loop fix। Update করলেই আর বারবার popup আসবে না।",
-  "updateSizeBytes": 4460418,
+  "sha256": "5f3e4c95181e7e8bd93bc4595f5763ecac93f6f220f3d774b72dec83b8bdb481",
+  "updateMessage": "MM Tube TV update — rail menu, focus, related video সব ঠিক। Update করলেই history ও favorites থাকবে।",
+  "updateSizeBytes": 4464514,
   "updateTitle": "MM Tube update available",
-  "updateUrl": "https://raw.githubusercontent.com/primemonir/prime-downloads/main/MMTube-19.apk"
+  "updateUrl": "https://raw.githubusercontent.com/primemonir/prime-downloads/main/MMTube-20.apk"
 }
