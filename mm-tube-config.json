@@ -1,25 +1,25 @@
 {
   "announcement": {
     "buttonText": "OK",
-    "id": "v119-2027-01-01",
-    "message": "MM Tube এখন Prime Edition — নতুন design, স্পষ্ট ছবি, ভালো quality।",
-    "title": "MM Tube Prime Edition",
+    "id": "v126-2027-01-01",
+    "message": "MM Tube এখন Prime Tube-এর মতো design — Shorts, Music, সব নতুন।",
+    "title": "MM Tube update",
     "url": ""
   },
   "changelog": [
-    "New: Prime Edition design ও loading, phone + TV দুটোতেই premium",
-    "New: video quality Auto 1080p/1.5K পর্যন্ত, নিজে বাড়ানো যাবে",
-    "Fixed: thumbnail ঝাপসা — এখন স্পষ্ট high-resolution",
-    "New: RAM অনুযায়ী automatic optimize, কম RAM TV-তেও crash ছাড়া",
-    "Fixed: Profile-এ click করলে app crash"
+    "New: Prime Tube-এর মতো design, icon ও loading — phone + TV",
+    "New: Shorts full-screen vertical player, আসল Shorts video",
+    "New: Music — Charts, Top artists, playlist ও Now Playing",
+    "Fixed: video click-এ crash, Profile crash",
+    "New: quality Auto 1080p/1.5K, স্পষ্ট thumbnail, RAM অনুযায়ী optimize"
   ],
   "forceUpdate": false,
-  "latestVersionCode": 119,
+  "latestVersionCode": 126,
   "latestVersionName": "1.0.1",
   "schema": 1,
-  "sha256": "03c4422470c38e27491a0e76d81f726fdaa7f236d00fbe03d6f16f2e85b51dad",
-  "updateMessage": "MM Tube Prime Edition তৈরি — নতুন design, স্পষ্ট thumbnail, ভালো quality। Update করলেই সব নতুন সুবিধা পাবেন, history ও favorites থাকবে।",
-  "updateSizeBytes": 4431442,
+  "sha256": "3792130cafd524188899928774e1781dead083f6925a2c82fa2d3f70daecacf9",
+  "updateMessage": "MM Tube-এর বড় update তৈরি — Prime Tube-এর মতো design, Shorts ও Music। Update করলেই সব নতুন সুবিধা পাবেন, history ও favorites থাকবে।",
+  "updateSizeBytes": 4460418,
   "updateTitle": "MM Tube update available",
-  "updateUrl": "https://raw.githubusercontent.com/primemonir/prime-downloads/main/MMTube-11.apk"
+  "updateUrl": "https://raw.githubusercontent.com/primemonir/prime-downloads/main/MMTube-18.apk"
 }
