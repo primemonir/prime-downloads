@@ -1,0 +1,23 @@
+{
+  "announcement": {
+    "buttonText": "OK",
+    "id": "v5-2027-01-01",
+    "message": "Prime Monir-এ maintenance lock + Admin announcement যোগ হয়েছে।",
+    "title": "Prime Monir update",
+    "url": ""
+  },
+  "changelog": [
+    "New: Admin থেকে maintenance lock — app খুললেই full-screen lock, সময় শেষে নিজে খুলবে",
+    "New: Admin announcement popup",
+    "New: force update / minimum version বাধ্যতামূলক update"
+  ],
+  "forceUpdate": false,
+  "latestVersionCode": 5,
+  "latestVersionName": "1.0.0",
+  "schema": 1,
+  "sha256": "f4e3e7b6ba6adb602af48739f4465098713c1767959f3a79d374400de516d730",
+  "updateMessage": "Prime Monir maintenance lock system এসেছে — Admin panel থেকে lock/announcement/force update সব চলবে।",
+  "updateSizeBytes": 1452247,
+  "updateTitle": "Prime Monir update available",
+  "updateUrl": "https://raw.githubusercontent.com/primemonir/prime-downloads/main/PrimeWeb-5.apk"
+}

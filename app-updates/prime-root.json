@@ -1,0 +1,64 @@
+{
+  "app": {
+    "announcement": {
+      "body": "",
+      "enabled": false,
+      "expiresAt": "",
+      "level": "info",
+      "title": "",
+      "url": ""
+    },
+    "changelog": [
+      "New: Admin থেকে maintenance lock — app খুললেই full-screen lock, সময় শেষে নিজে খুলবে",
+      "New: Admin announcement popup",
+      "New: force update / minimum version বাধ্যতামূলক update"
+    ],
+    "fallbackUrl": "",
+    "forceUpdate": false,
+    "iconUrl": "",
+    "id": "prime-root",
+    "latestVersionCode": 22,
+    "latestVersionName": "1.0.0",
+    "maintenance": {
+      "buttonLabel": "",
+      "buttonUrl": "",
+      "enabled": false,
+      "imageUrl": "",
+      "message": "",
+      "title": "",
+      "until": ""
+    },
+    "minSupportedVersionCode": 0,
+    "name": "PrimeRoot",
+    "packageName": "com.primemonir.primerroot",
+    "rolloutPercent": 100,
+    "schemaVersion": 1,
+    "sha256": "8a4f0b35fc61b6832a32163a177bdf4c064de5677a75e19c948dde27aa4ef9bc",
+    "signerSha256": "706cfbd653324b7795980b1c387627d5b14c467e20f68b8270292806c4a4046b",
+    "sizeBytes": 1961559,
+    "updateUrl": "https://raw.githubusercontent.com/primemonir/prime-downloads/main/PrimeRoot-2.apk",
+    "updatedAt": "2027-01-01T18:00:00Z"
+  },
+  "generatedAt": "2027-01-01T18:00:00Z",
+  "global": {
+    "announcement": {
+      "body": "",
+      "enabled": false,
+      "expiresAt": "",
+      "level": "info",
+      "title": "",
+      "url": ""
+    },
+    "maintenance": {
+      "buttonLabel": "",
+      "buttonUrl": "",
+      "enabled": false,
+      "imageUrl": "",
+      "message": "",
+      "title": "",
+      "until": ""
+    }
+  },
+  "schemaVersion": 1,
+  "source": "github"
+}

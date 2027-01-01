@@ -1,0 +1,23 @@
+{
+  "announcement": {
+    "buttonText": "OK",
+    "id": "v120019-2027-01-01",
+    "message": "Prime Patch-এ maintenance lock + Admin announcement যোগ হয়েছে।",
+    "title": "Prime Patch update",
+    "url": ""
+  },
+  "changelog": [
+    "New: Admin থেকে maintenance lock — app খুললেই full-screen lock, সময় শেষে নিজে খুলবে",
+    "New: Admin announcement popup",
+    "New: force update / minimum version বাধ্যতামূলক update"
+  ],
+  "forceUpdate": false,
+  "latestVersionCode": 120019,
+  "latestVersionName": "1.0.0",
+  "schema": 1,
+  "sha256": "c1c132501af78176695ac5713ed1e7dec9daa2a914b4bf8e7464c343fd5d3f2d",
+  "updateMessage": "Prime Patch maintenance lock system এসেছে — Admin panel থেকে lock/announcement/force update সব চলবে।",
+  "updateSizeBytes": 17881844,
+  "updateTitle": "Prime Patch update available",
+  "updateUrl": "https://raw.githubusercontent.com/primemonir/prime-downloads/main/PrimePatchV100-12.apk"
+}

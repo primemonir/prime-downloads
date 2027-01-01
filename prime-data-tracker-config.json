@@ -1,0 +1,23 @@
+{
+  "announcement": {
+    "buttonText": "OK",
+    "id": "v7-2027-01-01",
+    "message": "Prime Data Tracker-এ maintenance lock + Admin announcement যোগ হয়েছে।",
+    "title": "Prime Data Tracker update",
+    "url": ""
+  },
+  "changelog": [
+    "New: Admin থেকে maintenance lock — app খুললেই full-screen lock, সময় শেষে নিজে খুলবে",
+    "New: Admin announcement popup",
+    "New: force update / minimum version বাধ্যতামূলক update"
+  ],
+  "forceUpdate": false,
+  "latestVersionCode": 7,
+  "latestVersionName": "1.0.0",
+  "schema": 1,
+  "sha256": "30efc3996549d03100fbc6d4ce9c365f11af3801370749f159496842f00e4473",
+  "updateMessage": "Prime Data Tracker maintenance lock system এসেছে — Admin panel থেকে lock/announcement/force update সব চলবে।",
+  "updateSizeBytes": 2636895,
+  "updateTitle": "Prime Data Tracker update available",
+  "updateUrl": "https://raw.githubusercontent.com/primemonir/prime-downloads/main/PrimeDataTracker-2.apk"
+}

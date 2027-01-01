@@ -1,0 +1,23 @@
+{
+  "announcement": {
+    "buttonText": "OK",
+    "id": "v3-2027-01-01",
+    "message": "Fingerprint Style-এ maintenance lock + Admin announcement যোগ হয়েছে।",
+    "title": "Fingerprint Style update",
+    "url": ""
+  },
+  "changelog": [
+    "New: Admin থেকে maintenance lock — app খুললেই full-screen lock, সময় শেষে নিজে খুলবে",
+    "New: Admin announcement popup",
+    "New: force update / minimum version বাধ্যতামূলক update"
+  ],
+  "forceUpdate": false,
+  "latestVersionCode": 3,
+  "latestVersionName": "1.0.0",
+  "schema": 1,
+  "sha256": "83acc92cdc3c5c7ac0c17893989969cb8a1a16c37b0bcf9bd5daf1361cba5fff",
+  "updateMessage": "Fingerprint Style maintenance lock system এসেছে — Admin panel থেকে lock/announcement/force update সব চলবে।",
+  "updateSizeBytes": 33263,
+  "updateTitle": "Fingerprint Style update available",
+  "updateUrl": "https://raw.githubusercontent.com/primemonir/prime-downloads/main/FingerprintStyle-2.apk"
+}

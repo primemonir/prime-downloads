@@ -1,0 +1,23 @@
+{
+  "announcement": {
+    "buttonText": "OK",
+    "id": "v5-2027-01-01",
+    "message": "Maya-এ maintenance lock + Admin announcement যোগ হয়েছে।",
+    "title": "Maya update",
+    "url": ""
+  },
+  "changelog": [
+    "New: Admin থেকে maintenance lock — app খুললেই full-screen lock, সময় শেষে নিজে খুলবে",
+    "New: Admin announcement popup",
+    "New: force update / minimum version বাধ্যতামূলক update"
+  ],
+  "forceUpdate": false,
+  "latestVersionCode": 5,
+  "latestVersionName": "1.0.0",
+  "schema": 1,
+  "sha256": "2200c31edce9c98db065c05915de75ef9d83113e346d657bc2601a341c062c07",
+  "updateMessage": "Maya maintenance lock system এসেছে — Admin panel থেকে lock/announcement/force update সব চলবে।",
+  "updateSizeBytes": 12906770,
+  "updateTitle": "Maya update available",
+  "updateUrl": "https://raw.githubusercontent.com/primemonir/prime-downloads/main/Maya-5.apk"
+}

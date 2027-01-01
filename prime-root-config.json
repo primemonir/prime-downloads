@@ -1,0 +1,23 @@
+{
+  "announcement": {
+    "buttonText": "OK",
+    "id": "v22-2027-01-01",
+    "message": "PrimeRoot-এ maintenance lock + Admin announcement যোগ হয়েছে।",
+    "title": "PrimeRoot update",
+    "url": ""
+  },
+  "changelog": [
+    "New: Admin থেকে maintenance lock — app খুললেই full-screen lock, সময় শেষে নিজে খুলবে",
+    "New: Admin announcement popup",
+    "New: force update / minimum version বাধ্যতামূলক update"
+  ],
+  "forceUpdate": false,
+  "latestVersionCode": 22,
+  "latestVersionName": "1.0.0",
+  "schema": 1,
+  "sha256": "8a4f0b35fc61b6832a32163a177bdf4c064de5677a75e19c948dde27aa4ef9bc",
+  "updateMessage": "PrimeRoot maintenance lock system এসেছে — Admin panel থেকে lock/announcement/force update সব চলবে।",
+  "updateSizeBytes": 1961559,
+  "updateTitle": "PrimeRoot update available",
+  "updateUrl": "https://raw.githubusercontent.com/primemonir/prime-downloads/main/PrimeRoot-2.apk"
+}

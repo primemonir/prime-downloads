@@ -1,24 +1,24 @@
 {
   "announcement": {
     "buttonText": "OK",
-    "id": "v129-2027-01-01",
-    "message": "MM Tube TV mode + loading screen ঠিক হয়েছে।",
+    "id": "v130-2027-01-01",
+    "message": "MM Tube-এ maintenance lock + Admin announcement যোগ হয়েছে।",
     "title": "MM Tube update",
     "url": ""
   },
   "changelog": [
-    "Fixed: TV-তে mobile navigation-এর বদলে বাম three-line rail",
-    "Fixed: focus কালো হয়ে যাওয়া — সবুজ highlight",
-    "Fixed: loading screen গোল animated logo, লেখা ভেতরে",
-    "New: Admin panel থেকে update, deploy লাগবে না"
+    "New: Admin থেকে maintenance lock — app খুললেই full-screen lock, সময় শেষে নিজে খুলবে",
+    "New: Admin announcement popup",
+    "New: force update / minimum version বাধ্যতামূলক update",
+    "Fixed: download primary server fail হলে backup server থেকে retry"
   ],
   "forceUpdate": false,
-  "latestVersionCode": 129,
-  "latestVersionName": "1.0.1",
+  "latestVersionCode": 130,
+  "latestVersionName": "1.0.0",
   "schema": 1,
-  "sha256": "b2049bf11ba17f7881f5eaa71142a0d175eac66b084e7e9ee2cccdba5709fbc0",
-  "updateMessage": "MM Tube TV ঠিক হয়েছে — বাম rail menu, সবুজ focus, গোল animated logo। Update করলেই history ও favorites থাকবে।",
+  "sha256": "b5dd5fc5739420e74847737b0bb563336c4ec01366352f583f6f78856e8ce751",
+  "updateMessage": "MM Tube maintenance lock system এসেছে — Admin panel থেকে lock/announcement/force update সব চলবে। Update করলেই history ও favorites থাকবে।",
   "updateSizeBytes": 4464514,
   "updateTitle": "MM Tube update available",
-  "updateUrl": "https://raw.githubusercontent.com/primemonir/prime-downloads/main/MMTube-21.apk"
+  "updateUrl": "https://raw.githubusercontent.com/primemonir/prime-downloads/main/MMTube-22.apk"
 }

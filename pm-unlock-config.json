@@ -1,0 +1,23 @@
+{
+  "announcement": {
+    "buttonText": "OK",
+    "id": "v10001-2027-01-01",
+    "message": "PM Unlock-এ maintenance lock + Admin announcement যোগ হয়েছে।",
+    "title": "PM Unlock update",
+    "url": ""
+  },
+  "changelog": [
+    "New: Admin থেকে maintenance lock — app খুললেই full-screen lock, সময় শেষে নিজে খুলবে",
+    "New: Admin announcement popup",
+    "New: force update / minimum version বাধ্যতামূলক update"
+  ],
+  "forceUpdate": false,
+  "latestVersionCode": 10001,
+  "latestVersionName": "1.0.0",
+  "schema": 1,
+  "sha256": "f85406abd3f8c7939e2b77dd0e40fb89788e56cca8ce141ba16671aa6ed721c8",
+  "updateMessage": "PM Unlock-এ maintenance lock system যোগ হয়েছে — Admin panel থেকে lock/announcement/force update চলবে।",
+  "updateSizeBytes": 9267690,
+  "updateTitle": "PM Unlock update",
+  "updateUrl": "https://raw.githubusercontent.com/primemonir/prime-downloads/main/PMUnlock-21.apk"
+}
