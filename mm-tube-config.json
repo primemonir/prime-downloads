@@ -1,24 +1,25 @@
 {
-  "schema": 1,
-  "latestVersionCode": 112,
-  "latestVersionName": "1.0.1",
-  "forceUpdate": false,
-  "updateTitle": "MM Tube update available",
-  "updateMessage": "MM Tube-এর নতুন version তৈরি। Update করলেই সব নতুন সুবিধা পাবেন, history ও favorites থাকবে।",
-  "updateUrl": "https://raw.githubusercontent.com/primemonir/prime-downloads/main/MMTube-4.apk",
-  "updateSizeBytes": 2470339,
-  "sha256": "6e48b2d5296ab10f79d8f01e788e8e9dc41866060cf2481eda3006538d943dc8",
-  "changelog": [
-    "Fixed: ভিডিও মাঝপথে প্রথম থেকে শুরু হওয়া বন্ধ",
-    "New: ভিডিও শেষে পরের ভিডিও automatic play + Loop toggle",
-    "New: mouse click pause/play, seek bar-এ click করে skip, remote Up দিয়ে seek bar",
-    "New: Profile screen, Search ও Settings অনেক premium"
-  ],
   "announcement": {
-    "id": "v112-2026-12-31",
-    "title": "MM Tube 1.0.1",
-    "message": "MM Tube player এখন অনেক উন্নত — autoplay next, loop, mouse ও remote control ঠিক করা হয়েছে।",
     "buttonText": "OK",
+    "id": "v119-2027-01-01",
+    "message": "MM Tube এখন Prime Edition — নতুন design, স্পষ্ট ছবি, ভালো quality।",
+    "title": "MM Tube Prime Edition",
     "url": ""
-  }
+  },
+  "changelog": [
+    "New: Prime Edition design ও loading, phone + TV দুটোতেই premium",
+    "New: video quality Auto 1080p/1.5K পর্যন্ত, নিজে বাড়ানো যাবে",
+    "Fixed: thumbnail ঝাপসা — এখন স্পষ্ট high-resolution",
+    "New: RAM অনুযায়ী automatic optimize, কম RAM TV-তেও crash ছাড়া",
+    "Fixed: Profile-এ click করলে app crash"
+  ],
+  "forceUpdate": false,
+  "latestVersionCode": 119,
+  "latestVersionName": "1.0.1",
+  "schema": 1,
+  "sha256": "03c4422470c38e27491a0e76d81f726fdaa7f236d00fbe03d6f16f2e85b51dad",
+  "updateMessage": "MM Tube Prime Edition তৈরি — নতুন design, স্পষ্ট thumbnail, ভালো quality। Update করলেই সব নতুন সুবিধা পাবেন, history ও favorites থাকবে।",
+  "updateSizeBytes": 4431442,
+  "updateTitle": "MM Tube update available",
+  "updateUrl": "https://raw.githubusercontent.com/primemonir/prime-downloads/main/MMTube-11.apk"
 }
